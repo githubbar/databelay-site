@@ -15,7 +15,7 @@ const {
 } = Astro.props;
 
 const fullTitle = title ? `${title} · Data Belay` : 'Data Belay — data services for research and organizations';
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
 const path = unbase(Astro.url.pathname);
 const nav = [
   { href: '/', label: 'Home' },
