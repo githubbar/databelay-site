@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Legacy floppy disk, paper records and an old database flowing through a cleanup step into a modern SQL database and an open-format file">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6ef"/>
+      <stop offset="1" stop-color="#fde2cf"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/>
+    </marker>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#c2410c" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+
+  <!-- ===== Legacy sources (left, muted) ===== -->
+  <g stroke="#4a515c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- floppy disk -->
+    <g transform="translate(120 70)">
+      <rect x="0" y="0" width="190" height="190" rx="14" fill="#e9e5df"/>
+      <rect x="40" y="0" width="110" height="62" fill="#cfc9c0"/>
+      <rect x="110" y="10" width="24" height="42" fill="#e9e5df"/>
+      <rect x="28" y="96" width="134" height="80" rx="6" fill="#fbfaf7"/>
+      <line x1="46" y1="122" x2="144" y2="122" stroke-width="4"/>
+      <line x1="46" y1="146" x2="120" y2="146" stroke-width="4"/>
+    </g>
+
+    <!-- paper records stack -->
+    <g transform="translate(110 625)">
+      <rect x="34" y="-14" width="170" height="210" rx="8" fill="#e2ddd5" transform="rotate(6 119 91)"/>
+      <rect x="20" y="0" width="170" height="210" rx="8" fill="#ece8e1" transform="rotate(-3 105 105)"/>
+      <rect x="10" y="10" width="170" height="210" rx="8" fill="#fbfaf7"/>
+      <line x1="36" y1="52" x2="152" y2="52" stroke-width="4"/>
+      <line x1="36" y1="84" x2="152" y2="84" stroke-width="4"/>
+      <line x1="36" y1="116" x2="132" y2="116" stroke-width="4"/>
+      <line x1="36" y1="148" x2="146" y2="148" stroke-width="4"/>
+      <line x1="36" y1="180" x2="110" y2="180" stroke-width="4"/>
+    </g>
+
+    <!-- old database -->
+    <g transform="translate(130 330)">
+      <path d="M0 40 V220 C0 250 170 250 170 220 V40" fill="#e9e5df"/>
+      <ellipse cx="85" cy="40" rx="85" ry="30" fill="#f3f0eb"/>
+      <path d="M0 100 C0 130 170 130 170 100" fill="none"/>
+      <path d="M0 160 C0 190 170 190 170 160" fill="none"/>
+    </g>
+  </g>
+  <text x="215" y="505" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="30" font-weight="700" fill="#4a515c">.mdb</text>
+
+  <!-- ===== Flow arrows into the process step ===== -->
+  <g fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14">
+    <path d="M330 165 C450 165 500 330 565 405"/>
+    <path d="M325 450 C430 450 500 450 555 450"/>
+    <path d="M325 735 C450 735 500 570 565 495"/>
+  </g>
+
+  <!-- ===== Process / normalize (center) ===== -->
+  <g transform="translate(560 370)">
+    <rect x="0" y="0" width="160" height="160" rx="80" fill="#c2410c"/>
+    <!-- gear-ish ring -->
+    <g fill="none" stroke="#fbfaf7" stroke-width="8" stroke-linecap="round">
+      <circle cx="80" cy="80" r="38"/>
+      <path d="M80 26 V14 M80 146 V134 M26 80 H14 M146 80 H134 M42 42 L33 33 M118 118 L127 127 M118 42 L127 33 M42 118 L33 127"/>
+    </g>
+    <path d="M62 80 L76 94 L100 66" fill="none" stroke="#fbfaf7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="640" y="580" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#9a3412">clean · normalize · document</text>
+
+  <path d="M735 430 C800 430 800 300 860 290" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M735 470 C800 470 800 610 860 620" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+  <!-- ===== Modern targets (right, strong) ===== -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- modern SQL database -->
+    <g transform="translate(885 150)">
+      <path d="M0 40 V220 C0 252 200 252 200 220 V40" fill="#ffffff"/>
+      <ellipse cx="100" cy="40" rx="100" ry="32" fill="#fff1e8"/>
+      <path d="M0 100 C0 132 200 132 200 100" fill="none"/>
+      <path d="M0 160 C0 192 200 192 200 160" fill="none"/>
+    </g>
+    <!-- open-format document -->
+    <g transform="translate(905 520)">
+      <path d="M0 0 H120 L170 50 V230 H0 Z" fill="#ffffff"/>
+      <path d="M120 0 V50 H170" fill="#fff1e8"/>
+    </g>
+  </g>
+  <text x="985" y="325" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="40" font-weight="700" fill="#c2410c">SQL</text>
+  <text x="990" y="655" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="56" font-weight="700" fill="#c2410c">{ }</text>
+  <text x="990" y="710" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#4a515c">CSV · JSON</text>
+</svg>

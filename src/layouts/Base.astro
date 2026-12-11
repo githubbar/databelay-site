@@ -55,7 +55,7 @@ const nav = [
         </a>
         <nav aria-label="Main">
           {nav.map((item) => (
-            <a href={url(item.href)} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>
+            <a href={url(item.href)} class:list={[{ 'nav-home': item.href === '/' }]} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>
           ))}
         </nav>
       </div>
@@ -98,6 +98,11 @@ const nav = [
   }
   nav a:hover { color: var(--ink); background: var(--line); }
   nav a[aria-current='page'] { color: var(--ink); background: var(--accent-soft); }
+
+  .brand span { white-space: nowrap; }
+  @media (max-width: 480px) {
+    nav a.nav-home { display: none; }
+  }
 
   .site-footer { border-top: 1px solid var(--line); padding-block: 2.5rem; color: var(--ink-soft); font-size: 0.95rem; }
   .foot { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
