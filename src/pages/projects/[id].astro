@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { Image } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
+import { url } from '../../lib/url';
 
 export async function getStaticPaths() {
   const projects = await getCollection('projects');
@@ -16,7 +17,7 @@ const { Content } = await render(project);
 <Base title={title} description={summary}>
   <article class="section">
     <div class="container narrow">
-      <a href="/projects" class="back">← All projects</a>
+      <a href={url('/projects')} class="back">← All projects</a>
       <p class="eyebrow">{client ?? 'Project'} · {status === 'ongoing' ? 'Ongoing' : 'Completed'}</p>
       <h1>{title}</h1>
       <p class="lead">{summary}</p>

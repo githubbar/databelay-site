@@ -4,6 +4,7 @@ import ProjectCard from '../components/ProjectCard.astro';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import logo from '../assets/logo.png';
+import { url } from '../lib/url';
 import svcPlan from '../assets/svc-plan.jpg';
 import svcCollect from '../assets/svc-collect.jpg';
 import svcProcess from '../assets/svc-process.jpg';
@@ -36,8 +37,8 @@ const services = [
           run surveys and experiments, and build software to analyze and present the results.
         </p>
         <div class="cta">
-          <a class="btn" href="/contact">Start a conversation</a>
-          <a class="btn btn--ghost" href="/projects">See our projects</a>
+          <a class="btn" href={url('/contact')}>Start a conversation</a>
+          <a class="btn btn--ghost" href={url('/projects')}>See our projects</a>
         </div>
       </div>
       <Image src={logo} alt="Data Belay logo: a carabiner around a bar chart and bell curve" class="hero-logo" width={420} />
@@ -69,7 +70,7 @@ const services = [
           <p class="eyebrow">Selected work</p>
           <h2>Recent projects</h2>
         </div>
-        <a href="/projects">All projects →</a>
+        <a href={url('/projects')}>All projects →</a>
       </div>
       <div class="grid">
         {featured.map((p) => <ProjectCard project={p} />)}
