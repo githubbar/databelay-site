@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({ params: { id: project.id }, props: { project } }));
+}
+
+const { project } = Astro.props;
+const { title, summary, client, status, tags, image, imageAlt } = project.data;
+const { Content } = await render(project);
+---
+
+<Base title={title} description={summary}>
+  <article class="section">
+    <div class="container narrow">
+      <a href="/projects" class="back">← All projects</a>
+      <p class="eyebrow">{client ?? 'Project'} · {status === 'ongoing' ? 'Ongoing' : 'Completed'}</p>
+      <h1>{title}</h1>
+      <p class="lead">{summary}</p>
+      <ul class="tags">{tags.map((t) => <li>{t}</li>)}</ul>
+      {image && <Image src={image} alt={imageAlt} widths={[600, 1200]} sizes="(min-width: 800px) 760px, 100vw" class="hero-img" />}
+      <div class="prose"><Content /></div>
+      <a class="btn" href="mailto:databelay@gmail.com?subject=Project%20inquiry">Talk to us about a similar project</a>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .narrow { max-width: 760px; }
+  .back { display: inline-block; margin-bottom: 1.5rem; text-decoration: none; font-weight: 600; }
+  .tags { margin-bottom: 2rem; }
+  .narrow :global(.hero-img) { border-radius: var(--radius); margin-bottom: 2rem; width: 100%; }
+  .prose { font-size: 1.08rem; margin-bottom: 2.5rem; }
+</style>

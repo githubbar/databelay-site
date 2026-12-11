@@ -1,0 +1,104 @@
+---
+import '../styles/global.css';
+import { Image } from 'astro:assets';
+import logo from '../assets/logo.png';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Data Belay LLC helps researchers and organizations plan, collect, process, analyze, and preserve data — from project design to databases, AI, and reports.',
+} = Astro.props;
+
+const fullTitle = title ? `${title} · Data Belay` : 'Data Belay — data services for research and organizations';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/projects', label: 'Projects' },
+  { href: '/contact', label: 'Contact' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="canonical" href={canonical} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container bar">
+        <a href="/" class="brand" aria-label="Data Belay home">
+          <Image src={logo} alt="" width={40} height={46} />
+          <span>Data Belay</span>
+        </a>
+        <nav aria-label="Main">
+          {nav.map((item) => (
+            <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container foot">
+        <div>
+          <strong>Data Belay LLC</strong>
+          <p>Data services for researchers and organizations.</p>
+        </div>
+        <a href="mailto:databelay@gmail.com">databelay@gmail.com</a>
+        <small>© {new Date().getFullYear()} Data Belay LLC</small>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header {
+    position: sticky; top: 0; z-index: 5;
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand {
+    display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink);
+    font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
+  }
+  .brand :global(img) { width: 34px; height: auto; }
+  nav { display: flex; gap: 0.25rem; }
+  nav a {
+    color: var(--ink-soft); text-decoration: none; font-weight: 500;
+    padding: 0.4rem 0.8rem; border-radius: 999px;
+  }
+  nav a:hover { color: var(--ink); background: var(--line); }
+  nav a[aria-current='page'] { color: var(--ink); background: var(--accent-soft); }
+
+  .site-footer { border-top: 1px solid var(--line); padding-block: 2.5rem; color: var(--ink-soft); font-size: 0.95rem; }
+  .foot { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
+  .foot p { margin: 0; }
+</style>

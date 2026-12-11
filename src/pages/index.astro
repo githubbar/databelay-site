@@ -1,16 +1,113 @@
 ---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import logo from '../assets/logo.png';
+import svcPlan from '../assets/svc-plan.jpg';
+import svcCollect from '../assets/svc-collect.jpg';
+import svcProcess from '../assets/svc-process.jpg';
+import svcAnalyze from '../assets/svc-analyze.jpg';
+import svcWrite from '../assets/svc-write.jpg';
+import svcStore from '../assets/svc-store.jpg';
+
+const featured = (await getCollection('projects', (p) => p.data.featured)).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+const services = [
+  { title: 'Plan / Conceptualize', img: svcPlan, items: ['Proposal writing and editing', 'Project conceptualization', 'Methodological design'] },
+  { title: 'Collect / Organize', img: svcCollect, items: ['Project management', 'Instrument development (surveys, interview scripts)', 'Multimodal data collection: online, in-person, web scraping, 3D design, biometrics'] },
+  { title: 'Process / Transform', img: svcProcess, items: ['Cleaning and sanitizing data', 'Databases and SQL', 'Web applications and research software'] },
+  { title: 'Analyze / Visualize', img: svcAnalyze, items: ['Statistical analysis', 'Qualitative analysis', 'Natural language processing and AI', 'Data visualization'] },
+  { title: 'Synthesize / Write / Edit', img: svcWrite, items: ['Reports', 'Manuscripts'] },
+  { title: 'Store / Archive', img: svcStore, items: ['Database architecture', 'Data storage', 'Documentation'] },
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Base>
+  <section class="hero section">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Data Belay LLC</p>
+        <h1>Data support for your project, from first idea to final report.</h1>
+        <p class="lead">
+          Our team brings together social science and computer science skills. We help plan projects, organize data,
+          run surveys and experiments, and build software to analyze and present the results.
+        </p>
+        <div class="cta">
+          <a class="btn" href="/contact">Start a conversation</a>
+          <a class="btn btn--ghost" href="/projects">See our projects</a>
+        </div>
+      </div>
+      <Image src={logo} alt="Data Belay logo: a carabiner around a bar chart and bell curve" class="hero-logo" width={420} />
+    </div>
+  </section>
+
+  <section class="section section--alt" id="services">
+    <div class="container">
+      <p class="eyebrow">What we do</p>
+      <h2>Help at every stage of the data lifecycle</h2>
+      <div class="services">
+        {services.map((s) => (
+          <article class="service">
+            <Image src={s.img} alt="" widths={[240, 480]} sizes="120px" class="service-img" />
+            <div>
+              <h3>{s.title}</h3>
+              <ul>{s.items.map((i) => <li>{i}</li>)}</ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>Recent projects</h2>
+        </div>
+        <a href="/projects">All projects →</a>
+      </div>
+      <div class="grid">
+        {featured.map((p) => <ProjectCard project={p} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container contact-band">
+      <h2>Have a data project in mind?</h2>
+      <a class="btn" href="mailto:databelay@gmail.com">databelay@gmail.com</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; }
+  .hero-grid :global(.hero-logo) { width: 100%; max-width: 340px; justify-self: center; mix-blend-mode: multiply; }
+  .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+  .service {
+    display: grid; grid-template-columns: 96px 1fr; gap: 1.1rem; align-items: start;
+    padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper);
+  }
+  .service :global(.service-img) { width: 96px; height: 96px; object-fit: cover; border-radius: 10px; }
+  .service h3 { margin-bottom: 0.35rem; }
+  .service ul { margin: 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: 0.95rem; }
+
+  .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 2rem; }
+  .section-head a { font-weight: 600; text-decoration: none; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+
+  .contact-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+  .contact-band h2 { margin: 0; }
+
+  @media (max-width: 800px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-grid :global(.hero-logo) { max-width: 200px; order: -1; justify-self: start; }
+  }
+</style>

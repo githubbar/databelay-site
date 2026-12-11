@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { Image } from 'astro:assets';
+import team from '../assets/contact-team.jpg';
+---
+
+<Base title="Contact" description="Get in touch with Data Belay LLC about your data project.">
+  <section class="section">
+    <div class="container contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h1>Let's talk about your data.</h1>
+        <p class="lead">
+          We are a small team of researchers with years of experience in academia and government. Tell us about your
+          project — whether it is still an idea or already has data to work with.
+        </p>
+        <a class="btn" href="mailto:databelay@gmail.com">databelay@gmail.com</a>
+      </div>
+      <Image src={team} alt="Data Belay team" widths={[640, 1280]} sizes="(min-width: 900px) 520px, 100vw" class="team" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  .contact :global(.team) { border-radius: var(--radius); width: 100%; }
+  .btn { margin-top: 1rem; }
+  @media (max-width: 800px) { .contact { grid-template-columns: 1fr; } }
+</style>
