@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A virtual 3D store in a browser, with a respondent picking a product while a linked survey panel logs each action live">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A virtual 3D store in a browser, with a respondent picking a product while a linked survey panel logs each action and saves it to a database">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fff6ef"/>
@@ -54,34 +54,37 @@
   <circle cx="534" cy="397" r="62" fill="none" stroke="#c2410c" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/>
   <path d="M566 418 L566 474 L580 461 L591 485 L602 480 L591 457 L609 456 Z" fill="#ffffff" stroke="#15181d" stroke-width="5" stroke-linejoin="round"/>
 
-  <!-- cart -->
-  <g stroke="#15181d" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M150 615 H180 L205 690 H300 L320 635 H190"/>
-    <circle cx="218" cy="716" r="11" fill="#ffffff"/><circle cx="288" cy="716" r="11" fill="#ffffff"/>
-  </g>
-
-  <path d="M600 380 C700 360 720 330 790 330" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M600 380 C700 360 720 290 790 280" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
 
   <!-- live survey panel -->
   <g stroke="#15181d" stroke-width="6" stroke-linejoin="round">
-    <rect x="800" y="200" width="320" height="500" rx="20" fill="#ffffff"/>
-    <path d="M800 220 Q800 200 820 200 H1100 Q1120 200 1120 220 V270 H800 Z" fill="#15181d"/>
+    <rect x="800" y="140" width="320" height="500" rx="20" fill="#ffffff"/>
+    <path d="M800 160 Q800 140 820 140 H1100 Q1120 140 1120 160 V210 H800 Z" fill="#15181d"/>
   </g>
-  <text x="830" y="245" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#fbfaf7">Survey</text>
-  <circle cx="1028" cy="236" r="8" fill="#ea580c"/>
-  <text x="1044" y="244" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="#fbfaf7">live</text>
+  <text x="830" y="185" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#fbfaf7">Survey</text>
+  <circle cx="1028" cy="176" r="8" fill="#ea580c"/>
+  <text x="1044" y="184" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="#fbfaf7">live</text>
   <g font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#15181d">
-    <text x="862" y="330">viewed shelf</text>
-    <text x="862" y="400">picked up item</text>
-    <text x="862" y="470">added to cart</text>
-    <text x="862" y="540">checked out</text>
+    <text x="862" y="270">viewed shelf</text>
+    <text x="862" y="340">picked up item</text>
+    <text x="862" y="410">added to cart</text>
+    <text x="862" y="480">checked out</text>
   </g>
   <g font-family="Inter, system-ui, sans-serif" font-size="18" fill="#4a515c">
-    <text x="862" y="354">00:04</text><text x="862" y="424">00:11</text><text x="862" y="494">00:19</text><text x="862" y="564">00:26</text>
+    <text x="862" y="294">00:04</text><text x="862" y="364">00:11</text><text x="862" y="434">00:19</text><text x="862" y="504">00:26</text>
   </g>
-  <path d="M838 322 V532" stroke="#fde2cf" stroke-width="5"/>
-  <g fill="#c2410c"><circle cx="838" cy="322" r="10"/><circle cx="838" cy="392" r="10"/><circle cx="838" cy="462" r="10"/></g>
-  <circle cx="838" cy="532" r="10" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
-  <rect x="830" y="610" width="260" height="56" rx="12" fill="#fff1e8"/>
-  <text x="960" y="646" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#c2410c">synced to Qualtrics</text>
+  <path d="M838 262 V472" stroke="#fde2cf" stroke-width="5"/>
+  <g fill="#c2410c"><circle cx="838" cy="262" r="10"/><circle cx="838" cy="332" r="10"/><circle cx="838" cy="402" r="10"/></g>
+  <circle cx="838" cy="472" r="10" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
+  <rect x="830" y="550" width="260" height="56" rx="12" fill="#fff1e8"/>
+  <text x="960" y="586" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#c2410c">synced to Qualtrics</text>
+
+  <!-- events saved to a database -->
+  <path d="M960 648 V700" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M890 732 V830 C890 856 1030 856 1030 830 V732" fill="#ffffff"/>
+    <ellipse cx="960" cy="732" rx="70" ry="22" fill="#fff1e8"/>
+    <path d="M890 781 C890 805 1030 805 1030 781" fill="none"/>
+  </g>
+  <text x="1048" y="800" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="30" font-weight="700" fill="#c2410c">SQL</text>
 </svg>

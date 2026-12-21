@@ -13,20 +13,19 @@
   </defs>
   <rect width="1200" height="900" fill="url(#bg)"/>
   <rect width="1200" height="900" fill="url(#dots)"/>
-  <!-- stack of books with a graduation cap -->
+  <!-- course materials: one open book -->
   <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="70" y="560" width="270" height="70" rx="10" fill="#ffffff"/>
-    <rect x="95" y="490" width="250" height="70" rx="10" fill="#fff1e8"/>
-    <rect x="80" y="420" width="250" height="70" rx="10" fill="#e9e5df"/>
-    <path d="M110 560 V630 M305 490 V560 M120 420 V490" stroke-width="5"/>
-    <path d="M205 300 L320 345 L205 390 L90 345 Z" fill="#15181d"/>
-    <path d="M145 368 V405 C175 425 235 425 265 405 V368" fill="#15181d"/>
+    <path d="M205 360 C170 335 120 330 75 340 V560 C120 550 170 555 205 580 Z" fill="#ffffff"/>
+    <path d="M205 360 C240 335 290 330 335 340 V560 C290 550 240 555 205 580 Z" fill="#fff1e8"/>
   </g>
-  <path d="M310 350 V400" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
-  <circle cx="310" cy="406" r="9" fill="#c2410c"/>
-  <text x="205" y="690" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a515c">course materials</text>
+  <g stroke="#4a515c" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M100 390 C130 384 160 386 180 394 M100 430 C130 424 160 426 180 434 M100 470 C130 464 150 466 170 472"/>
+    <path d="M230 394 C250 386 280 384 310 390 M230 434 C250 426 280 424 310 430"/>
+  </g>
+  <path d="M230 474 C250 466 280 464 310 470" stroke="#c2410c" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <text x="205" y="640" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a515c">course materials</text>
 
-  <path d="M355 520 C385 520 390 480 420 470" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M350 460 H420" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
 
   <!-- retrieved passages -->
   <g stroke="#4a515c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
