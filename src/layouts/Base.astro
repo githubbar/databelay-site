@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-import logo from '../assets/logo.svg';
+import { Image } from 'astro:assets';
+import logo from '../assets/logo.png';
 import { url, unbase } from '../lib/url';
 
 interface Props {
@@ -54,7 +55,7 @@ const nav = [
     <header class="site-header">
       <div class="container bar">
         <a href={url('/')} class="brand" aria-label="Data Belay home">
-          <img src={logo.src} alt="" width="34" height="34" />
+          <Image src={logo} alt="" width={40} height={46} />
           <span>Data Belay</span>
         </a>
         <nav aria-label="Main">
@@ -94,7 +95,7 @@ const nav = [
     display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink);
     font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
   }
-  .brand img { width: 34px; height: 34px; }
+  .brand :global(img) { width: 34px; height: auto; }
   nav { display: flex; gap: 0.25rem; }
   nav a {
     color: var(--ink-soft); text-decoration: none; font-weight: 500;
