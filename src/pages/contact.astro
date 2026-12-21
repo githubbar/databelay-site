@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { Image } from 'astro:assets';
-import team from '../assets/contact-team.jpg';
+import contactArt from '../assets/illustrations/contact.svg';
 ---
 
 <Base title="Contact" description="Get in touch with Data Belay LLC about your data project.">
@@ -16,14 +15,14 @@ import team from '../assets/contact-team.jpg';
         </p>
         <a class="btn" href="mailto:databelay@gmail.com">databelay@gmail.com</a>
       </div>
-      <Image src={team} alt="Data Belay team" widths={[640, 1280]} sizes="(min-width: 900px) 520px, 100vw" class="team" />
+      <img src={contactArt.src} alt="" width={contactArt.width} height={contactArt.height} class="team" />
     </div>
   </section>
 </Base>
 
 <style>
   .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
-  .contact :global(.team) { border-radius: var(--radius); width: 100%; }
+  .contact .team { border-radius: var(--radius); width: 100%; }
   .btn { margin-top: 1rem; }
   @media (max-width: 800px) { .contact { grid-template-columns: 1fr; } }
 </style>

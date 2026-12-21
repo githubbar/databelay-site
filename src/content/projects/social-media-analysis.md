@@ -4,8 +4,8 @@ summary: Tools to collect posts and media from a social network, store them in S
 client: Research university
 status: completed
 tags: [Web scraping, SQL, NLP, LLMs]
-image: ../../assets/proj-social.jpg
-imageAlt: Social media analysis project illustration
+image: ../../assets/illustrations/proj-social.svg
+imageAlt: Posts collected into a SQL database and classified by a language model into ethos, pathos and logos
 order: 1
 featured: true
 ---

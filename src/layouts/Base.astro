@@ -17,6 +17,7 @@ const {
 const fullTitle = title ? `${title} · Data Belay` : 'Data Belay — data services for research and organizations';
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
 const path = unbase(Astro.url.pathname);
+const ogImage = new URL(url('/og.png'), Astro.site ?? Astro.url);
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/projects', label: 'Projects' },
@@ -38,6 +39,10 @@ const nav = [
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

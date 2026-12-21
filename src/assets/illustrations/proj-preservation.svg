@@ -66,7 +66,7 @@
     </g>
     <path d="M62 80 L76 94 L100 66" fill="none" stroke="#fbfaf7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <text x="640" y="580" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#9a3412">clean · normalize · document</text>
+  <text x="640" y="580" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#9a3412" stroke="#feede1" stroke-width="14" stroke-linejoin="round" paint-order="stroke">clean · normalize · document</text>
 
   <path d="M735 430 C800 430 800 300 860 290" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
   <path d="M735 470 C800 470 800 610 860 620" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>

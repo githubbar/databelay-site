@@ -4,8 +4,8 @@ summary: Testing commercial and open-source LLMs with RAG and LangChain for teac
 client: Higher education
 status: ongoing
 tags: [LLMs, RAG, LangChain, Evaluation]
-image: ../../assets/proj-ai-edu.jpg
-imageAlt: AI for education project illustration
+image: ../../assets/illustrations/proj-ai-edu.svg
+imageAlt: Course materials searched by retrieval and passed to a language model that drafts lessons and grades work
 order: 2
 featured: true
 ---

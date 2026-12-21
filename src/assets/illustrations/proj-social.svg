@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Posts from a phone flowing into a SQL database, then classified by a language model into ethos, pathos and logos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6ef"/>
+      <stop offset="1" stop-color="#fde2cf"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/>
+    </marker>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#c2410c" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <!-- phone with posts -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="80" y="220" width="240" height="460" rx="36" fill="#ffffff"/>
+    <path d="M165 246 H235" stroke-width="8"/>
+  </g>
+  <g stroke="#4a515c" stroke-width="5" stroke-linecap="round" fill="#e9e5df">
+    <circle cx="130" cy="310" r="20"/><path d="M165 300 H285 M165 326 H250" fill="none"/>
+    <circle cx="130" cy="430" r="20" fill="#fde2cf"/><path d="M165 420 H285 M165 446 H240" fill="none"/>
+    <circle cx="130" cy="550" r="20"/><path d="M165 540 H285 M165 566 H260" fill="none"/>
+  </g>
+  <g stroke="#e4e1da" stroke-width="3"><path d="M105 370 H295 M105 490 H295"/></g>
+
+  <path d="M335 450 H400" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+  <!-- database -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M410 360 V530 C410 560 580 560 580 530 V360" fill="#ffffff"/>
+    <ellipse cx="495" cy="360" rx="85" ry="28" fill="#fff1e8"/>
+    <path d="M410 417 C410 445 580 445 580 417 M410 474 C410 502 580 502 580 474" fill="none"/>
+  </g>
+  <text x="495" y="600" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="34" font-weight="700" fill="#c2410c">SQL</text>
+
+  <path d="M595 450 H625" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+  <!-- language model -->
+  <circle cx="700" cy="450" r="66" fill="#c2410c"/>
+  <text x="700" y="463" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="38" font-weight="700" fill="#fbfaf7">LLM</text>
+  <text x="700" y="560" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#9a3412">classify</text>
+
+  <g fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round">
+    <path d="M770 425 C800 380 800 230 840 215" marker-end="url(#arrow)"/>
+    <path d="M772 450 H835" marker-end="url(#arrow)"/>
+    <path d="M770 475 C800 520 800 670 840 685" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- classified posts -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <path d="M860 150 H1110 Q1125 150 1125 165 V265 Q1125 280 1110 280 H900 L875 305 V280 H860 Q845 280 845 265 V165 Q845 150 860 150 Z"/>
+    <path d="M860 385 H1110 Q1125 385 1125 400 V500 Q1125 515 1110 515 H900 L875 540 V515 H860 Q845 515 845 500 V400 Q845 385 860 385 Z"/>
+    <path d="M860 620 H1110 Q1125 620 1125 635 V735 Q1125 750 1110 750 H900 L875 775 V750 H860 Q845 750 845 735 V635 Q845 620 860 620 Z"/>
+  </g>
+  <rect x="870" y="172" width="120" height="40" rx="20" fill="#c2410c"/>
+  <rect x="870" y="407" width="120" height="40" rx="20" fill="#ea580c"/>
+  <rect x="870" y="642" width="120" height="40" rx="20" fill="#9a3412"/>
+  <g font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="930" y="200">ethos</text><text x="930" y="435">pathos</text><text x="930" y="670">logos</text>
+  </g>
+  <g stroke="#4a515c" stroke-width="5" stroke-linecap="round">
+    <path d="M872 245 H1090 M872 480 H1060 M872 715 H1095 M1010 192 H1095 M1010 427 H1080 M1010 662 H1090"/>
+  </g>
+</svg>
