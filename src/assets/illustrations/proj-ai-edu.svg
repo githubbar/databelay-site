@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Course materials searched by retrieval, passed to a language model that drafts lessons and grades work">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6ef"/>
+      <stop offset="1" stop-color="#fde2cf"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/>
+    </marker>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#c2410c" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <!-- stack of books with a graduation cap -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="70" y="560" width="270" height="70" rx="10" fill="#ffffff"/>
+    <rect x="95" y="490" width="250" height="70" rx="10" fill="#fff1e8"/>
+    <rect x="80" y="420" width="250" height="70" rx="10" fill="#e9e5df"/>
+    <path d="M110 560 V630 M305 490 V560 M120 420 V490" stroke-width="5"/>
+    <path d="M205 300 L320 345 L205 390 L90 345 Z" fill="#15181d"/>
+    <path d="M145 368 V405 C175 425 235 425 265 405 V368" fill="#15181d"/>
+  </g>
+  <path d="M310 350 V400" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="310" cy="406" r="9" fill="#c2410c"/>
+  <text x="205" y="690" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a515c">course materials</text>
+
+  <path d="M355 520 C385 520 390 480 420 470" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+  <!-- retrieved passages -->
+  <g stroke="#4a515c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="440" y="320" width="150" height="190" rx="10" fill="#ece8e1" transform="rotate(-6 515 415)"/>
+    <rect x="440" y="320" width="150" height="190" rx="10" fill="#fbfaf7"/>
+    <path d="M465 360 H565 M465 392 H565 M465 424 H540" fill="none"/>
+  </g>
+  <rect x="458" y="378" width="114" height="30" rx="6" fill="#c2410c" opacity="0.18"/>
+  <g stroke="#c2410c" stroke-width="10" stroke-linecap="round" fill="none">
+    <circle cx="565" cy="490" r="40" fill="#fff1e8" stroke-width="8"/>
+    <path d="M593 520 L625 552"/>
+  </g>
+  <text x="525" y="610" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#9a3412">retrieve</text>
+
+  <path d="M630 430 H670" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+  <!-- model chip -->
+  <g stroke="#15181d" stroke-width="6" stroke-linecap="round">
+    <path d="M710 350 V325 M750 350 V325 M790 350 V325 M710 510 V535 M750 510 V535 M790 510 V535 M670 390 H645 M670 430 H645 M670 470 H645 M830 390 H855 M830 430 H855 M830 470 H855"/>
+    <rect x="670" y="350" width="160" height="160" rx="22" fill="#15181d"/>
+  </g>
+  <text x="750" y="443" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="40" font-weight="700" fill="#fbfaf7">LLM</text>
+
+  <path d="M860 400 C890 390 880 290 915 275" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M860 460 C890 470 880 560 915 575" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+  <!-- lesson draft -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M940 150 H1120 Q1135 150 1135 165 V325 Q1135 340 1120 340 H990 L960 368 V340 H940 Q925 340 925 325 V165 Q925 150 940 150 Z" fill="#ffffff"/>
+  </g>
+  <g stroke="#4a515c" stroke-width="5" stroke-linecap="round"><path d="M955 245 H1105 M955 280 H1070"/></g>
+  <rect x="955" y="180" width="120" height="36" rx="18" fill="#fff1e8" stroke="#c2410c" stroke-width="3"/>
+  <text x="1015" y="205" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#c2410c">lesson</text>
+
+  <!-- graded paper -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round">
+    <path d="M940 480 H1070 L1120 530 V770 H940 Z" fill="#ffffff"/>
+    <path d="M1070 480 V530 H1120" fill="#fff1e8"/>
+  </g>
+  <g stroke="#4a515c" stroke-width="5" stroke-linecap="round"><path d="M965 560 H1040 M965 600 H1095 M965 640 H1095 M965 680 H1060"/></g>
+  <circle cx="1075" cy="725" r="38" fill="#c2410c"/>
+  <text x="1075" y="742" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="46" font-weight="700" fill="#ffffff">A</text>
+</svg>

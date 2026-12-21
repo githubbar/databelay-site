@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
-import { Image } from 'astro:assets';
-import logo from '../assets/logo.png';
+import logo from '../assets/logo.svg';
 import { url, unbase } from '../lib/url';
 
 interface Props {
@@ -17,6 +16,7 @@ const {
 const fullTitle = title ? `${title} · Data Belay` : 'Data Belay — data services for research and organizations';
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
 const path = unbase(Astro.url.pathname);
+const ogImage = new URL(url('/og.png'), Astro.site ?? Astro.url);
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/projects', label: 'Projects' },
@@ -38,6 +38,10 @@ const nav = [
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -50,7 +54,7 @@ const nav = [
     <header class="site-header">
       <div class="container bar">
         <a href={url('/')} class="brand" aria-label="Data Belay home">
-          <Image src={logo} alt="" width={40} height={46} />
+          <img src={logo.src} alt="" width="34" height="34" />
           <span>Data Belay</span>
         </a>
         <nav aria-label="Main">
@@ -90,7 +94,7 @@ const nav = [
     display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink);
     font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
   }
-  .brand :global(img) { width: 34px; height: auto; }
+  .brand img { width: 34px; height: 34px; }
   nav { display: flex; gap: 0.25rem; }
   nav a {
     color: var(--ink-soft); text-decoration: none; font-weight: 500;

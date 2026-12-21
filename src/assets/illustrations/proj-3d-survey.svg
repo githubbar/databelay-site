@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="A virtual 3D store in a browser, with a respondent picking a product while a linked survey panel logs each action live">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6ef"/>
+      <stop offset="1" stop-color="#fde2cf"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/>
+    </marker>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#c2410c" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <!-- browser window -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round">
+    <rect x="70" y="140" width="680" height="620" rx="22" fill="#ffffff"/>
+    <path d="M70 200 H750"/>
+  </g>
+  <g fill="#e4e1da"><circle cx="108" cy="170" r="9"/><circle cx="138" cy="170" r="9"/><circle cx="168" cy="170" r="9"/></g>
+
+  <!-- floor with perspective -->
+  <path d="M73 757 L73 610 L210 540 H610 L747 610 V757 Z" fill="#fde2cf" opacity="0.7"/>
+  <g stroke="#e8c9b3" stroke-width="3"><path d="M210 540 L130 757 M343 540 L310 757 M477 540 L510 757 M610 540 L690 757 M100 640 H720 M80 700 H740"/></g>
+
+  <!-- shelves -->
+  <g stroke="#15181d" stroke-width="5" stroke-linejoin="round">
+    <rect x="150" y="250" width="240" height="300" rx="6" fill="#fbfaf7"/>
+    <rect x="430" y="250" width="240" height="300" rx="6" fill="#fbfaf7"/>
+    <path d="M150 350 H390 M150 450 H390 M430 350 H670 M430 450 H670" />
+  </g>
+  <g stroke="#15181d" stroke-width="4" stroke-linejoin="round">
+    <rect x="172" y="290" width="44" height="60" rx="4" fill="#c2410c"/>
+    <rect x="228" y="300" width="44" height="50" rx="4" fill="#e9e5df"/>
+    <rect x="284" y="280" width="40" height="70" rx="4" fill="#4a515c"/>
+    <rect x="336" y="304" width="38" height="46" rx="4" fill="#fff1e8"/>
+    <rect x="172" y="404" width="56" height="46" rx="4" fill="#fff1e8"/>
+    <rect x="240" y="390" width="40" height="60" rx="4" fill="#4a515c"/>
+    <rect x="292" y="400" width="80" height="50" rx="4" fill="#e9e5df"/>
+    <rect x="172" y="496" width="80" height="54" rx="4" fill="#e9e5df"/>
+    <rect x="264" y="500" width="50" height="50" rx="4" fill="#c2410c"/>
+    <rect x="452" y="296" width="60" height="54" rx="4" fill="#e9e5df"/>
+    <rect x="524" y="284" width="40" height="66" rx="4" fill="#fff1e8"/>
+    <rect x="576" y="300" width="74" height="50" rx="4" fill="#4a515c"/>
+    <rect x="452" y="392" width="44" height="58" rx="4" fill="#4a515c"/>
+    <rect x="576" y="398" width="72" height="52" rx="4" fill="#fff1e8"/>
+    <rect x="452" y="500" width="64" height="50" rx="4" fill="#fff1e8"/>
+    <rect x="528" y="492" width="44" height="58" rx="4" fill="#e9e5df"/>
+    <rect x="584" y="502" width="62" height="48" rx="4" fill="#c2410c"/>
+  </g>
+  <!-- picked product, lifted off the shelf -->
+  <rect x="506" y="360" width="56" height="74" rx="5" fill="#c2410c" stroke="#15181d" stroke-width="5" transform="rotate(-8 534 397)"/>
+  <circle cx="534" cy="397" r="62" fill="none" stroke="#c2410c" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/>
+  <path d="M566 418 L566 474 L580 461 L591 485 L602 480 L591 457 L609 456 Z" fill="#ffffff" stroke="#15181d" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- cart -->
+  <g stroke="#15181d" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 615 H180 L205 690 H300 L320 635 H190"/>
+    <circle cx="218" cy="716" r="11" fill="#ffffff"/><circle cx="288" cy="716" r="11" fill="#ffffff"/>
+  </g>
+
+  <path d="M600 380 C700 360 720 330 790 330" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+  <!-- live survey panel -->
+  <g stroke="#15181d" stroke-width="6" stroke-linejoin="round">
+    <rect x="800" y="200" width="320" height="500" rx="20" fill="#ffffff"/>
+    <path d="M800 220 Q800 200 820 200 H1100 Q1120 200 1120 220 V270 H800 Z" fill="#15181d"/>
+  </g>
+  <text x="830" y="245" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#fbfaf7">Survey</text>
+  <circle cx="1028" cy="236" r="8" fill="#ea580c"/>
+  <text x="1044" y="244" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="#fbfaf7">live</text>
+  <g font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#15181d">
+    <text x="862" y="330">viewed shelf</text>
+    <text x="862" y="400">picked up item</text>
+    <text x="862" y="470">added to cart</text>
+    <text x="862" y="540">checked out</text>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="18" fill="#4a515c">
+    <text x="862" y="354">00:04</text><text x="862" y="424">00:11</text><text x="862" y="494">00:19</text><text x="862" y="564">00:26</text>
+  </g>
+  <path d="M838 322 V532" stroke="#fde2cf" stroke-width="5"/>
+  <g fill="#c2410c"><circle cx="838" cy="322" r="10"/><circle cx="838" cy="392" r="10"/><circle cx="838" cy="462" r="10"/></g>
+  <circle cx="838" cy="532" r="10" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
+  <rect x="830" y="610" width="260" height="56" rx="12" fill="#fff1e8"/>
+  <text x="960" y="646" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#c2410c">synced to Qualtrics</text>
+</svg>

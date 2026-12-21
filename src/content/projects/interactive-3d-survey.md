@@ -4,8 +4,8 @@ summary: A 3D online store simulator, connected to Qualtrics, that tracked how r
 client: Academic research team
 status: completed
 tags: [3D, Qualtrics, Survey design, Behavioral data]
-image: ../../assets/proj-3d-survey.jpg
-imageAlt: Interactive 3D shopping survey illustration
+image: ../../assets/illustrations/proj-3d-survey.svg
+imageAlt: A virtual 3D store in a browser, with a linked survey panel logging each shopper action live
 order: 3
 featured: true
 ---

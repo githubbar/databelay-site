@@ -1,16 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
-import banner from '../assets/home-banner.svg';
+import banner from '../assets/illustrations/home-hero.svg';
 import { url } from '../lib/url';
-import svcPlan from '../assets/svc-plan.jpg';
-import svcCollect from '../assets/svc-collect.jpg';
-import svcProcess from '../assets/svc-process.jpg';
-import svcAnalyze from '../assets/svc-analyze.jpg';
-import svcWrite from '../assets/svc-write.jpg';
-import svcStore from '../assets/svc-store.jpg';
+import svcPlan from '../assets/illustrations/svc-plan.svg';
+import svcCollect from '../assets/illustrations/svc-collect.svg';
+import svcProcess from '../assets/illustrations/svc-process.svg';
+import svcAnalyze from '../assets/illustrations/svc-analyze.svg';
+import svcWrite from '../assets/illustrations/svc-write.svg';
+import svcStore from '../assets/illustrations/svc-store.svg';
 
 const featured = (await getCollection('projects', (p) => p.data.featured)).sort(
   (a, b) => a.data.order - b.data.order,
@@ -52,7 +51,7 @@ const services = [
       <div class="services">
         {services.map((s) => (
           <article class="service">
-            <Image src={s.img} alt="" widths={[240, 480]} sizes="120px" class="service-img" />
+            <img src={s.img.src} alt="" width="96" height="96" loading="lazy" class="service-img" />
             <div>
               <h3>{s.title}</h3>
               <ul>{s.items.map((i) => <li>{i}</li>)}</ul>
@@ -103,7 +102,7 @@ const services = [
     display: grid; grid-template-columns: 96px 1fr; gap: 1.1rem; align-items: start;
     padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper);
   }
-  .service :global(.service-img) { width: 96px; height: 96px; object-fit: cover; border-radius: 10px; }
+  .service .service-img { width: 96px; height: 96px; border-radius: 20px; }
   .service h3 { margin-bottom: 0.35rem; }
   .service ul { margin: 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: 0.95rem; }
 
